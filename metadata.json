@@ -1,0 +1,5 @@
+{
+  "name": "Black Queen (Hearts)",
+  "description": "A classic 4-player card game where the goal is to avoid the Black Queen and Hearts. Features smart bots and responsive gameplay.",
+  "requestFramePermissions": []
+}
